@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Business card</string>
+    <string name="avatar_content_description">User avatar</string>
+    <string name="full_name_label">Vyacheslav Radygin</string>
+    <string name="group_label">Group</string>
+    <string name="gmail_icon">Mail</string>
+    <string name="messenger_icon">Messenger</string>
+</resources>
